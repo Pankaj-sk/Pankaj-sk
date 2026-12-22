@@ -44,7 +44,7 @@ I designed and version-controlled the operating model that makes product managem
 
 I introduced AWS AI-DLC as the team's AI-driven engineering workflow and drove its adoption. Work now moves from intent to shipped code through structured, human-gated stages run by specialized agent personas, with sensors and an audit trail, in place of ad-hoc AI usage. I built the onboarding path and operating model, stood up a program-level mission-control dashboard that consolidates runs across products on GitLab Pages, and proved the workflow on real builds: a graph-database backend across all 14 stages, and an MCP proof of concept.
 
-### Governed agentic access to an HR system of record (proof of concept)
+### Governed agentic access to an HR system of record
 
 I led a build-versus-buy evaluation for agentic access to an HR system. The proof of concept is a self-hosted MCP server that exposes the system to AI agents through on-behalf-of OAuth, governed by an MCP gateway. It proved a live read and a governed on-behalf-of write that the system's approval route caught, and confirmed that a service-account write is correctly denied. The question it answers is whether standard APIs plus MCP meet the need without a vendor-native agent license.
 
