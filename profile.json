@@ -1,0 +1,399 @@
+{
+  "candidate": "Pankaj Suresh Kumar",
+  "target_roles": [
+    "AI Architect",
+    "Principal AI Product Manager"
+  ],
+  "generated": "2026-12-22",
+  "positioning": {
+    "ai_architect": "Designs agentic-AI systems end to end — evaluation harnesses, MCP/agent governance, knowledge-graph context engines — and the AI-native delivery model that produces them; introduced AWS AI-DLC and drove its adoption across the team.",
+    "principal_ai_pm": "Owns a production, org-wide agentic AI assistant and the platform around it: roadmap, requirements, authorization/UAT quality, system integrations, live quality and adoption metrics, and an AI-native product operating model. Takes AI from proof-of-concept to production-grade."
+  },
+  "projects": [
+    {
+      "project": "Agentic evaluation harness for enterprise AI assistants",
+      "summary": "Consolidated several separate test and evaluation efforts into one product: a product-agnostic engine with pluggable execution adapters and an LLM-as-judge, with the HR assistant as the first target.",
+      "points": [
+        {
+          "role_fit": "AI Architect",
+          "task": "Unify fragmented AI testing/evaluation efforts into one product.",
+          "responsibility": "Defined the product architecture and consolidated multiple repositories into one engine with pluggable layers (engine, execution adapters, datasets, judges, reporters, registry, versioned schema); made the engine product-agnostic with the HR assistant as the first target.",
+          "skills": [
+            "product/platform architecture",
+            "consolidation & refactoring strategy",
+            "test & evaluation strategy",
+            "domain modeling"
+          ],
+          "tools_tech": [
+            "Python",
+            "pytest",
+            "Git/GitLab",
+            "AI-DLC"
+          ]
+        },
+        {
+          "role_fit": "AI Architect",
+          "task": "Design an agentic evaluation pipeline for an enterprise AI assistant.",
+          "responsibility": "Architected a spec/registry -> runner -> execution-adapter -> LLM-as-judge -> versioned-schema -> reporter pipeline, with adapters for browser (Playwright), MCP/API, AWS Bedrock AgentCore with ITSM read-back, and an offline mock.",
+          "skills": [
+            "agentic-AI evaluation",
+            "agent trajectory & tool-use scoring",
+            "RAG/groundedness evaluation",
+            "system design"
+          ],
+          "tools_tech": [
+            "Playwright",
+            "AWS Bedrock AgentCore",
+            "ServiceNow",
+            "Python",
+            "MCP"
+          ]
+        },
+        {
+          "role_fit": "Principal AI PM",
+          "task": "Measure GenAI quality objectively and gate releases on it.",
+          "responsibility": "Defined the metric contract (groundedness, tool-selection F1, routing accuracy, citation grounding, safety-refusal, task success) with deterministic metrics plus a calibrated LLM judge, CI pass/fail gates, and a versioned result schema feeding Grafana dashboards.",
+          "skills": [
+            "GenAI quality metrics",
+            "evaluator calibration",
+            "release gating",
+            "AI observability"
+          ],
+          "tools_tech": [
+            "Grafana",
+            "GitLab CI",
+            "Python"
+          ]
+        },
+        {
+          "role_fit": "Principal AI PM",
+          "task": "Validate authorization (RBAC / on-behalf-of) of a live HR assistant.",
+          "responsibility": "Drove negative and positive RBAC/on-behalf-of campaigns across multiple user roles, adjudicated outcomes against approved workflow documents, logged defects, and verified system-of-record writes end to end.",
+          "skills": [
+            "authorization/security testing",
+            "privacy & data-isolation evaluation",
+            "QA leadership",
+            "defect adjudication"
+          ],
+          "tools_tech": [
+            "Playwright",
+            "ServiceNow HRSD",
+            "Google Sheets/Drive",
+            "Jira"
+          ]
+        },
+        {
+          "role_fit": "AI Architect",
+          "task": "Give the harness a credible, auditable track record.",
+          "responsibility": "Captured provenance of live campaigns (functional workflow testing across dozens of HR areas; RBAC negative/positive) with evidence screenshots, run transcripts, and sheet write-backs, kept as the product's lineage.",
+          "skills": [
+            "test evidence management",
+            "traceability",
+            "auditability"
+          ],
+          "tools_tech": [
+            "Playwright",
+            "Google Drive/Sheets",
+            "Markdown/YAML"
+          ]
+        }
+      ]
+    },
+    {
+      "project": "Context engine for enterprise integration architecture",
+      "summary": "A context engine to read and visualize HR system designs across past, proposed, current, and simulated states, driven conversationally through an agentic interface.",
+      "points": [
+        {
+          "role_fit": "AI Architect",
+          "task": "Build a context engine for enterprise integration architecture.",
+          "responsibility": "Architected a dual-backend graph engine (portable JSON as canonical source of truth plus an optional Neo4j projection behind one interface) that reads, visualizes, and analyses the HR integration model, queryable in natural language via a coding agent.",
+          "skills": [
+            "knowledge-graph architecture",
+            "data modeling",
+            "enterprise/systems architecture",
+            "agentic interfaces"
+          ],
+          "tools_tech": [
+            "Python",
+            "NetworkX",
+            "Neo4j",
+            "Podman",
+            "Mermaid"
+          ]
+        },
+        {
+          "role_fit": "AI Architect",
+          "task": "Keep the architecture model live rather than hand-maintained.",
+          "responsibility": "Designed pluggable, merge-not-overwrite ingestion from authoritative feeds (diagram exports, HRIS integration metadata via RaaS, and peer-system feeds) with canonical identity resolution and idempotent cleanup.",
+          "skills": [
+            "data integration",
+            "ingestion pipeline design",
+            "identity resolution",
+            "master-data hygiene"
+          ],
+          "tools_tech": [
+            "Neo4j",
+            "Workday RaaS",
+            "Python"
+          ]
+        },
+        {
+          "role_fit": "Principal AI PM",
+          "task": "Support architecture decisions with analysis and simulation.",
+          "responsibility": "Added impact/blast-radius and PageRank-influence queries and what-if simulation (add/remove/update an edge, analyse, discard) so stakeholders can reason about change and failure without mutating the canonical model.",
+          "skills": [
+            "graph analytics",
+            "decision support",
+            "scenario/what-if analysis"
+          ],
+          "tools_tech": [
+            "NetworkX",
+            "Neo4j"
+          ]
+        },
+        {
+          "role_fit": "AI Architect",
+          "task": "Produce governance-ready design artifacts for a new backend.",
+          "responsibility": "Ran an AI-DLC workflow across inception, construction, and operation to generate the system, security, infrastructure, and provisioning artifacts required for internal security and infrastructure review.",
+          "skills": [
+            "AI-driven SDLC",
+            "architecture governance",
+            "security/infra design"
+          ],
+          "tools_tech": [
+            "AI-DLC",
+            "Podman",
+            "Neo4j"
+          ]
+        }
+      ]
+    },
+    {
+      "project": "AI-native product-management operating model",
+      "summary": "The versioned operating model that makes product management AI-driven: always-on context, one-click AI workflows, specs, MCP tool wiring, and AI-DLC delivery.",
+      "points": [
+        {
+          "role_fit": "Principal AI PM",
+          "task": "Make product management AI-native and repeatable.",
+          "responsibility": "Designed and version-controlled an operating model (steering context, one-click hooks for roadmap generation, defect/feedback triage, dependency mapping and testing, plus specs and MCP tool wiring) so any AI agent inherits full product context and runs standardized PM workflows.",
+          "skills": [
+            "AI-native product operating model",
+            "context/prompt engineering",
+            "PM process design",
+            "tool orchestration"
+          ],
+          "tools_tech": [
+            "Kiro",
+            "MCP",
+            "AI-DLC",
+            "Markdown"
+          ]
+        },
+        {
+          "role_fit": "AI Architect",
+          "task": "Drive structured delivery with AI under governance.",
+          "responsibility": "Used AI-DLC to run multi-stage builds (requirements -> design -> construction -> operation) with gated human approvals, sensors, and an audit trail, delegating to specialized agent personas.",
+          "skills": [
+            "AI-driven delivery lifecycle",
+            "agent orchestration",
+            "delivery governance"
+          ],
+          "tools_tech": [
+            "AI-DLC",
+            "GitLab"
+          ]
+        },
+        {
+          "role_fit": "AI Architect",
+          "task": "Bring order to a sprawling multi-repo AI portfolio.",
+          "responsibility": "Mapped the portfolio across Jira, GitLab, and local workspaces; consolidated it into coherent, version-controlled products in a single source tree with backups; landed changes through the GitLab REST API when direct git push was unavailable.",
+          "skills": [
+            "portfolio/architecture governance",
+            "platform hygiene",
+            "source-control strategy"
+          ],
+          "tools_tech": [
+            "GitLab REST API",
+            "Git",
+            "Jira",
+            "PowerShell"
+          ]
+        }
+      ]
+    },
+    {
+      "project": "AWS AI-DLC adoption — engineering-workflow transformation",
+      "summary": "Introduced AWS AI-DLC (AI-Driven Development Life Cycle) as the team's AI-driven engineering workflow, onboarded the team, and stood up a program-level mission-control dashboard for delivery visibility.",
+      "points": [
+        {
+          "role_fit": "Principal AI PM",
+          "task": "Introduce and drive team-wide adoption of an AI-driven engineering workflow.",
+          "responsibility": "Championed and rolled out AWS AI-DLC as the standard way the team takes work from intent to shipped code — structured, human-gated stages run by specialized agent personas, with sensors and an audit trail — turning ad-hoc AI usage into a governed delivery lifecycle (an organization-level ways-of-working change).",
+          "skills": [
+            "engineering-workflow transformation",
+            "change management",
+            "AI delivery methodology",
+            "org influence / ways-of-working"
+          ],
+          "tools_tech": [
+            "AWS AI-DLC",
+            "Kiro",
+            "GitLab"
+          ]
+        },
+        {
+          "role_fit": "Principal AI PM",
+          "task": "Onboard and enable the team on the new workflow.",
+          "responsibility": "Built the onboarding path and operating model (scopes, agent personas, steering context, setup guides) and brought team members onto AI-DLC so they could run governed, multi-stage builds themselves.",
+          "skills": [
+            "developer enablement & training",
+            "process design",
+            "documentation",
+            "adoption"
+          ],
+          "tools_tech": [
+            "AI-DLC scopes & agents",
+            "Kiro",
+            "Markdown guides"
+          ]
+        },
+        {
+          "role_fit": "AI Architect",
+          "task": "Give the program visibility into AI-driven delivery.",
+          "responsibility": "Stood up a program-level mission-control dashboard that consolidates AI-DLC run records across products and publishes snapshots to GitLab Pages, so leadership can see where each build stands across the portfolio.",
+          "skills": [
+            "delivery observability",
+            "program management",
+            "reporting / dashboards"
+          ],
+          "tools_tech": [
+            "GitLab Pages",
+            "GitLab CI"
+          ]
+        },
+        {
+          "role_fit": "AI Architect",
+          "task": "Prove the workflow on real, production-bound builds.",
+          "responsibility": "Ran real builds end to end through AI-DLC (a graph-database backend across all 14 stages, and an MCP proof of concept) — inception through operation with human-gated approvals — producing the design, security, and infrastructure artifacts required for internal review.",
+          "skills": [
+            "applied AI-driven SDLC",
+            "architecture governance",
+            "quality gating"
+          ],
+          "tools_tech": [
+            "AWS AI-DLC",
+            "GitLab"
+          ]
+        }
+      ]
+    },
+    {
+      "project": "Governed agentic access to an HR system of record (PoC)",
+      "summary": "A self-hosted MCP server exposing an HR system to AI agents via on-behalf-of OAuth, governed by an MCP gateway; run as a build-vs-buy evaluation against a vendor-native license.",
+      "points": [
+        {
+          "role_fit": "AI Architect",
+          "task": "Decide build-vs-buy for agentic access to an HR system.",
+          "responsibility": "Led a self-hosted MCP-server PoC with the identity, access and audit plane on an MCP gateway, to test whether standard APIs plus MCP meet the need without a vendor-native agent license.",
+          "skills": [
+            "MCP/agent architecture",
+            "agent governance (authN/authZ/audit)",
+            "build-vs-buy analysis",
+            "enterprise integration"
+          ],
+          "tools_tech": [
+            "MCP",
+            "TrueFoundry MCP Gateway",
+            "Workday API (REST/RaaS)",
+            "Okta OIDC",
+            "Podman",
+            "GitLab CI"
+          ]
+        },
+        {
+          "role_fit": "AI Architect",
+          "task": "Prove safe, governed agent writes to a system of record.",
+          "responsibility": "Demonstrated a live read and an on-behalf-of governed write that the system's approval routing caught, and verified that a service-account write is correctly denied (writes require user context by design).",
+          "skills": [
+            "identity & authorization architecture",
+            "OAuth / OBO token exchange",
+            "secure-by-design integration"
+          ],
+          "tools_tech": [
+            "OAuth (refresh-token + auth-code OBO)",
+            "MCP",
+            "Python"
+          ]
+        }
+      ]
+    },
+    {
+      "project": "Org-wide agentic HR assistant — product leadership (in production)",
+      "summary": "Owns an agentic HR assistant as a product, live across the whole organization at EchoStar, spanning knowledge/data, agentic workflows, and employee-workforce routing.",
+      "points": [
+        {
+          "role_fit": "Principal AI PM",
+          "task": "Own a production, org-wide agentic AI assistant product line.",
+          "responsibility": "Drove roadmap, requirements, user feedback management, UAT, and defect resolution across HR/IT self-service, and the system integrations (ITSM, HRIS and payroll/workforce systems) behind them — for a product in production and used across the entire organization.",
+          "metrics": {
+            "in_production_since": "2026",
+            "employees_served": "7,000+",
+            "conversations": "50,000+",
+            "interactions": "130,000+",
+            "cases_submitted": "8,000+",
+            "case_deflection_rate": "80%+",
+            "satisfaction": "4.2/5 across 4,500+ ratings",
+            "source": "Internal production analytics dashboard (point-in-time, rounded down)"
+          },
+          "skills": [
+            "AI product leadership",
+            "stakeholder management",
+            "roadmap & requirements",
+            "cross-system integration strategy"
+          ],
+          "tools_tech": [
+            "Jira",
+            "Confluence",
+            "ServiceNow HRSD",
+            "Workday"
+          ]
+        },
+        {
+          "role_fit": "AI Architect",
+          "task": "Take agentic AI from proof-of-concept to production-grade.",
+          "responsibility": "Made the assistant and its supporting systems production-ready — hardening for scale and reliability, CI/containerization, identity/authorization and audit governance, evaluation/quality gates, and operational readiness — carrying work from PoC through to a live, org-wide deployment rather than stopping at a demo.",
+          "skills": [
+            "productionization / hardening",
+            "reliability & operational readiness",
+            "secure-by-design (authN/authZ/audit)",
+            "CI/CD & containerization",
+            "quality gating"
+          ],
+          "tools_tech": [
+            "GitLab CI",
+            "Podman/containers",
+            "Okta OIDC",
+            "MCP gateway governance",
+            "evaluation quality gates"
+          ]
+        },
+        {
+          "role_fit": "Principal AI PM",
+          "task": "Instrument the product so the org can self-serve its own analytics.",
+          "responsibility": "Delivered a conversational analytics layer over the assistant's live usage (ask questions like case deflection rate, top drivers of negative ratings, most common cases), turning raw product telemetry into a self-service agentic dashboard.",
+          "skills": [
+            "AI/BI & product analytics",
+            "conversational analytics design",
+            "metrics instrumentation",
+            "data storytelling"
+          ],
+          "tools_tech": [
+            "agentic analytics UI",
+            "product telemetry",
+            "LLM query interface"
+          ]
+        }
+      ]
+    }
+  ]
+}
